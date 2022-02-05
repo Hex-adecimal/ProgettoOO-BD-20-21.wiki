@@ -16,14 +16,14 @@ A partire dal diagramma delle classi, per ottenere il class diagram del dominio 
 Inoltre la visibilità della maggior parte degli attributi è stata messa privata, tranne per gli attributi di **User** e **Quiz**, essendo due generalizzazioni. Verrano creati degli appositi "getter & setter" per l'accesso degli attributi.
 Infine è stato reso il modello più simile alla realtà aggiungento le composizioni tra **OpenAnswer, ClosedAnswer** e **TestTaken**.
 
+<img width="1349" alt="Schermata 2022-02-05 alle 17 32 26" src="https://user-images.githubusercontent.com/91316353/152650437-59f9b909-1e32-4075-930c-aa1010bbf4e5.png">
 
 
 # Diagramma di dettaglio delle classi nel dominio della soluzione
-## Model *
+## Model
 A partire dal diagramma del dominio del problema, sono stati specificati i tipi ad ogni attributo, e sono state creati i prototipi delle funzioni, che hanno sostituito le responsabilità. 
 
-<img width="1168" alt="Schermata 2022-01-30 alle 12 44 40" src="https://user-images.githubusercontent.com/91316353/151698276-4b208fe7-bae7-49dd-a9c8-dea9e7bc81ae.png">
-
+<img width="1194" alt="Schermata 2022-02-05 alle 17 42 56" src="https://user-images.githubusercontent.com/91316353/152650557-4b0d0bd8-9625-4a27-b271-f25ceb8b4a2e.png">
 
 ### Dizionario degli attributi
  Nome Classe | Attributo | Visibilità | Tipo   | Descrizione 
