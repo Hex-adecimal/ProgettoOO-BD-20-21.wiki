@@ -93,7 +93,7 @@ Inoltre appunto verranno implementate le responsabilità, presenti nel class dia
  Student | viewTestResult | Public | Void | TestTaken test
  ClosedAnswer | reviseClosedAnswer | Void | ClosedQuiz quiz
 
-// Inserire screenshot
+<img width="1001" alt="Schermata 2022-02-08 alle 20 01 28" src="https://user-images.githubusercontent.com/91316353/153057508-f165bd4b-abc7-4ac2-88ea-438c456f6a11.png">
 
 ## Controller
 
