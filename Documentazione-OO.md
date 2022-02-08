@@ -76,22 +76,22 @@ A partire dal diagramma del dominio del problema, sono stati specificati i tipi 
 I tipi dei metodi "create" sono stati scelti interi, per poter riportare eventuali errori.
 
 ## DAO *
-Per le interfacce DAO sarà presente un interfaccia per ogni classe del model, anche se nell'implementazione delle DAO tramite PostgreSQL le classi User e Quiz non verranno implementate, dato che il database PostgreSQL che viene utilizzato non sfrutta la funzionalità NoSql, ma solo Sql. 
+Per le interfacce DAO sarà presente un interfaccia per ogni classe del model, anche se nell'implementazione delle DAO tramite PostgreSQL le classi User e Quiz non verranno implementate, dato che il database PostgreSQL che viene utilizzato non sfrutta la funzionalità NoSql, ma solo Sql. **DA VEDERE**
 
 Tutte le interfacce conterranno dei metodi per la lettura e modifica di ogni colonna nel database, che rappresenterà un rispettivo attributo della rispettiva classe nel model. 
 
 Inoltre appunto verranno implementate le responsabilità, presenti nel class diagram della soluzione, che riguardano la comunicazione con il database:
-### Dizionario dei metodi DAO
+### Dizionario dei metodi DAO * 
  Nome Classe | Metodo | Visibilità | Tipo | Parametri
  ----------- | --------- | ---------- | -------| ----------- 
- User | registerUser | Public | int | String firstName, String lastName, String email, String username, String Password
- Professor | createTest | Public | int | String name, DateTime startingDateTime, DateTime closingDateTime, float minScore
+ User | registerUser | Public | User | String firstName, String lastName, String email, String username, String Password
+ Professor | createTest | Public | Test | String name, DateTime startingDateTime, DateTime closingDateTime, float minScore
  Professor | reviseOpenAnswer | Public | Void | OpenAnswer answer
- Professor | createClass | Public | int | String name, int CFU
- Professor | createLecture | Public | int | String title, String link
- Student | turnInTest | Public | int | TestTaken test
+ Professor | createClass | Public | Class | String name, int CFU
+ Professor | createLecture | Public | Lecture | String title, String link
+ Student | turnInTest | Public | Test | Test test
  Student | viewTestResult | Public | Void | TestTaken test
- ClosedAnswer | reviseClosedAnswer Public | Void | ClosedQuiz quiz
+ ClosedAnswer | reviseClosedAnswer | Public | Void | ClosedQuiz quiz
 
 <img width="1001" alt="Schermata 2022-02-08 alle 20 01 28" src="https://user-images.githubusercontent.com/91316353/153057508-f165bd4b-abc7-4ac2-88ea-438c456f6a11.png">
 
