@@ -20,10 +20,18 @@ Infine è stato reso il modello più simile alla realtà aggiungento le composiz
 
 
 # Diagramma di dettaglio delle classi nel dominio della soluzione
-## Model
-A partire dal diagramma del dominio del problema, sono stati specificati i tipi ad ogni attributo, e sono state creati i prototipi delle funzioni, che hanno sostituito le responsabilità. 
+Nel diagramma delle soluzioni sono presenti i seguenti package:
+- **Model**: In questo package vi sono le classi che abbiamo individuato;
+- **DAO**: Qui sono presenti le interfacce per la comunicazione con il database;
+- **Database**: E' presente una sola classe, che permette l'accesso e la comunicazione con il database;
+- **GUI**: Qui sono presenti tutti i JFrame per l'interfaccia grafica;
+- **Controller**: In questo package avremo una sola classe, che si occupa della comunicazione tra l'interfaccia grafica e i dati;
+- **PostgreImplementationDAO**: Infine in questo package sono presenti le classi che implementano le interfacce DAO, e che ci permetteranno di comunicare con un database Postgres.
 
-<img width="1194" alt="Schermata 2022-02-05 alle 17 42 56" src="https://user-images.githubusercontent.com/91316353/152650557-4b0d0bd8-9625-4a27-b271-f25ceb8b4a2e.png">
+## Model
+A partire dal diagramma del dominio del problema, sono stati specificati i tipi ad ogni attributo.
+
+<img width="688" alt="Schermata 2022-03-07 alle 09 26 24" src="https://user-images.githubusercontent.com/91316353/156994956-0e54da80-93ab-48ad-928d-79c268952a15.png">
 
 ### Dizionario degli attributi
  Nome Classe | Attributo | Visibilità | Tipo   | Descrizione 
@@ -72,8 +80,6 @@ A partire dal diagramma del dominio del problema, sono stati specificati i tipi 
  -- 
  Lecture | Title | Private | String |
  Lecture | Link | Private | String |
-
-I tipi dei metodi "create" sono stati scelti interi, per poter riportare eventuali errori.
 
 ## DAO *
 Per le interfacce DAO sarà presente un interfaccia per ogni classe del model, anche se nell'implementazione delle DAO tramite PostgreSQL le classi User e Quiz non verranno implementate, dato che il database PostgreSQL che viene utilizzato non sfrutta la funzionalità NoSql, ma solo Sql. **DA VEDERE**
