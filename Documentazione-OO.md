@@ -28,6 +28,8 @@ Nel diagramma delle soluzioni sono presenti i seguenti package:
 - **Controller**: In questo package avremo una sola classe, che si occupa della comunicazione tra l'interfaccia grafica e i dati;
 - **PostgreImplementationDAO**: Infine in questo package sono presenti le classi che implementano le interfacce DAO, e che ci permetteranno di comunicare con un database Postgres.
 
+<img width="591" alt="Schermata 2022-03-14 alle 13 29 53" src="https://user-images.githubusercontent.com/91316353/158183192-2843f5b2-53f9-49a1-8933-a59674eaff66.png">
+
 ## Model
 A partire dal diagramma del dominio del problema, sono stati specificati i tipi ad ogni attributo.
 
@@ -81,10 +83,6 @@ A partire dal diagramma del dominio del problema, sono stati specificati i tipi 
  Lecture | Title | Private | String |
  Lecture | Link | Private | String |
 
-## DAO
-
-<img width="1001" alt="Schermata 2022-02-08 alle 20 01 28" src="https://user-images.githubusercontent.com/91316353/153057508-f165bd4b-abc7-4ac2-88ea-438c456f6a11.png">
-
 ## Database
 In questo package è presente una sola classe, che permette l'accesso e la comunicazione con il database, essa è definita come segue:
 ### Dizionario degli attributi
@@ -103,6 +101,10 @@ In questo package è presente una sola classe, che permette l'accesso e la comun
  QuizDBConnection() | public | Costruttore | 
  getConnection() | public | Connection |
  getInstance() | public | static QuizDBConnection |
+
+## GUI
+
+<img width="1088" alt="Schermata 2022-03-14 alle 15 20 18" src="https://user-images.githubusercontent.com/91316353/158191667-945e424a-20d4-4ea8-a02e-17716dfa3a83.png">
 
 ## Controller
 In questo package avremo una sola classe, che si occupa della comunicazione tra l'interfaccia grafica e i dati, essa è definita come segue:
@@ -142,7 +144,17 @@ In questo package avremo una sola classe, che si occupa della comunicazione tra 
  getStudentClasses() | public | ArrayList of String |
  updateAccount(String, String, String, String, String, String) | public | void |
  getTestInformations(String) | public | ArrayList of String |
- 
-## GUI
+
+## PostgreImplementationDAO & DAO
+In questi packages sono presenti sia le interfacce DAO, che le classi che implementano le interfacce DAO, e che ci permetteranno di comunicare con un database Postgres, esse sono definite come segue:
+
+<img width="769" alt="Schermata 2022-03-14 alle 14 34 51" src="https://user-images.githubusercontent.com/91316353/158183130-d5bd1f69-b539-4556-8b5b-26982dcee1d5.png">
+
+Nel diagramma sono stati omessi getters & setters per aumentare la leggibilità. 
 
 # Sequence diagram (di due funzionalità scelte)
+## Login
+Dalla schermata di log in è possibile inserire le credenziali (email o username, e password), e selezionare dal toggleButton Student o Professor, poi sarà possibile cliccare il Button Login per poter accedere. Una volta fatto ciò quello che accade è che la GUI controllerà se le credenziali inserite sono valide e, se sono valide, verrà creato un oggetto Home. Dipenderà dal toggleButton se questa Home è una HomeStudent o una HomeProfessor. ...
+
+## InsertTestAndQuizzes
+ 
