@@ -154,7 +154,9 @@ Nel diagramma sono stati omessi getters & setters per aumentare la leggibilità.
 
 # Sequence diagram (di due funzionalità scelte)
 ## Login
-Dalla schermata di log in è possibile inserire le credenziali (email o username, e password), e selezionare dal toggleButton Student o Professor, poi sarà possibile cliccare il Button Login per poter accedere. Una volta fatto ciò quello che accade è che la GUI controllerà se le credenziali inserite sono valide e, se sono valide, verrà creato un oggetto Home. Dipenderà dal toggleButton se questa Home è una HomeStudent o una HomeProfessor. ...
+Dalla schermata di log in è possibile inserire le credenziali (email o username, e password), e selezionare dal toggleButton Student o Professor, poi sarà possibile cliccare il Button Login per poter accedere. Una volta fatto ciò quello che accade è che la GUI controllerà se le credenziali inserite sono valide e, se sono valide, verrà creato un oggetto Home. Dipenderà dal toggleButton se questa Home è una HomeStudent o una HomeProfessor.
+
+<img width="1001" alt="Schermata 2022-03-14 alle 16 29 44" src="https://user-images.githubusercontent.com/91316353/158205885-c68892dc-e237-4a68-b29b-043e3a7b0c3c.png">
 
 ## InsertTestAndQuizzes
 ![Immagine 2022-03-14 162806](https://user-images.githubusercontent.com/93043279/158205529-981e1a2a-9862-4d41-8586-6d9b6d81bd4a.png)
