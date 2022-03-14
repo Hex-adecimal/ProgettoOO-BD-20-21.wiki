@@ -85,8 +85,64 @@ A partire dal diagramma del dominio del problema, sono stati specificati i tipi 
 
 <img width="1001" alt="Schermata 2022-02-08 alle 20 01 28" src="https://user-images.githubusercontent.com/91316353/153057508-f165bd4b-abc7-4ac2-88ea-438c456f6a11.png">
 
-## Controller
+## Database
+In questo package è presente una sola classe, che permette l'accesso e la comunicazione con il database, essa è definita come segue:
+### Dizionario degli attributi
+ Attributo | Visibilità | Tipo |
+ --------- | ---------- | ---- |
+ instance | private | static QuizDBConnection |
+ conn | private | Connection |
+ name | private | String |
+ password | private | String |
+ url | private | String |
+ driver | private | String |
 
+### Dizionario dei metodi
+ Metodo | Visibilità | Tipo di ritorno |
+ ------ | ---------- | --------------- |
+ QuizDBConnection() | public | Costruttore | 
+ getConnection() | public | Connection |
+ getInstance() | public | static QuizDBConnection |
+
+## Controller
+In questo package avremo una sola classe, che si occupa della comunicazione tra l'interfaccia grafica e i dati, essa è definita come segue:
+### Dizionario degli attributi
+ Attributo | Visibilità | Tipo |
+ --------- | ---------- | ---- |
+ user | private | User |
+ classDAO | private | ClassDAO |
+ closedQuizDAO | private | ClosedQuizDAO |
+ openQuizDAO | private | OpenQuizDAO |
+ professorDAO | private | ProfessorDAO |
+ studentDAO | private | StudentDAO |
+ testDAO | private | TestDAO |
+ testTakenDAO | private | TestTakenDAO |
+ userDAO | private | UserDAO |
+
+### Dizionario dei metodi 
+ Metodo | Visibilità | Tipo di ritorno |
+ ------ | ---------- | --------------- |
+ Controller() | public | Costruttore | 
+ logIn(String, String, String) | public | void | 
+ userIsNull() | public | boolean | 
+ signUpS(String, String, String, String, String) | public | void | 
+ signUpP(String, String, String, String, String) | public | void |
+ getNSetProfessorClasses() | public |  ArrayList of String |
+ getNSetProfessorTests() | public | ArrayList of String |
+ getTestString(String) | public | String | 
+ getTestStartingDate(String) | public | Date |
+ getTestStartingTime(String) | public | Time |
+ getCodTestByName(String) | public | String |
+ getOpenQuizStrings(String) | public | ArrayList of String | 
+ getClosedQuizStrings(String) | public | ArrayList of String | 
+ insertTestNQuizzes(TestCreation, String, String) | public | void |
+ updateTestNQuizzes(TestCreation, String x 5, float, ArrayList of String x 2) | public | void |
+ deleteTestNQuizzes(String) | public | void | 
+ getStudentTestsTaken() | public | ArrayList of String |
+ getStudentClasses() | public | ArrayList of String |
+ updateAccount(String, String, String, String, String, String) | public | void |
+ getTestInformations(String) | public | ArrayList of String |
+ 
 ## GUI
 
 # Sequence diagram (di due funzionalità scelte)
