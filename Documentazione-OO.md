@@ -36,15 +36,15 @@ A partire dal diagramma del dominio del problema, sono stati specificati i tipi 
 <img width="688" alt="Schermata 2022-03-07 alle 09 26 24" src="https://user-images.githubusercontent.com/91316353/156994956-0e54da80-93ab-48ad-928d-79c268952a15.png">
 
 ### Dizionario degli attributi
- Nome Classe | Attributo | Visibilità | Tipo   | Descrizione 
- ----------- | --------- | ---------- | -------| ----------- 
- Test        | Name      | Private | String | Il nome del test 
+ Nome Classe | Attributo | Visibilità | Tipo   |
+ ----------- | --------- | ---------- | -------|
+ Test        | Name      | Private | String |
  Test        | CreationDate | Private | Date | 
  Test        | StartingDateTime | Private | DateTime | 
  Test        | ClosingDateTime | Private | DateTime | 
  Test        | MinScore | Private | float | 
  --  
- Quiz        | Question  | Protected | String | La domanda del quiz
+ Quiz        | Question  | Protected | String |
  -- 
  ClosedQuiz | AnswerA | Private | String | 
  ClosedQuiz | AnswerB | Private | String |
