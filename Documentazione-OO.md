@@ -157,4 +157,5 @@ Nel diagramma sono stati omessi getters & setters per aumentare la leggibilità.
 Dalla schermata di log in è possibile inserire le credenziali (email o username, e password), e selezionare dal toggleButton Student o Professor, poi sarà possibile cliccare il Button Login per poter accedere. Una volta fatto ciò quello che accade è che la GUI controllerà se le credenziali inserite sono valide e, se sono valide, verrà creato un oggetto Home. Dipenderà dal toggleButton se questa Home è una HomeStudent o una HomeProfessor. ...
 
 ## InsertTestAndQuizzes
+![insertTestNQuizzes](https://user-images.githubusercontent.com/93043279/158201039-b943e48a-b357-4e49-8457-d9c53fc7cdc9.jpg)
  
